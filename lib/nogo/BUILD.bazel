@@ -5,6 +5,6 @@ nogo(
     config = ":config.json",
     visibility = ["//visibility:public"],  # must have public visibility
     deps = TOOLS_NOGO + [
-        #
+        "//lib/nogo/linters/errcheck",
     ],
 )
